@@ -15,13 +15,16 @@ Ketuk gambar untuk membuka video lengkapnya.
   <tr>
     <td width="33%" valign="top"><a href="video/animasi-perjalanan.mp4"><img src="video/animasi-perjalanan.webp" alt="Animasi perjalanan"></a><br><b>Animasi perjalanan</b><br>Video yang dibuat aplikasi</td>
     <td width="33%" valign="top"><a href="video/kursor.mp4"><img src="video/kursor.webp" alt="Kursor"></a><br><b>Kursor</b><br>Lima karakter yang selalu bergerak</td>
-    <td width="33%" valign="top"><a href="video/mode-eksplorasi.mp4"><img src="video/mode-eksplorasi.webp" alt="Mode Eksplorasi"></a><br><b>Mode Eksplorasi</b><br>Acak rute, ganti checkpoint, lalu capai cincinnya</td>
+    <td width="33%" valign="top"><a href="video/mode-eksplorasi.mp4"><img src="video/mode-eksplorasi.webp" alt="Explore"></a><br><b>Explore</b><br>Acak rute, ganti checkpoint, lalu capai cincinnya</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="video/mini-game.mp4"><img src="video/mini-game.webp" alt="Mini game"></a><br><b>Mini game</b><br>Lari dari pengejar di jalan sungguhan, lalu simpan jejaknya jadi rute</td>
   </tr>
 </table>
 
 ## Mode
 
-Pilih **Ke tujuan** atau **Eksplorasi** di kartu rute. Keduanya bisa memakai rute Normal atau Gravel.
+Pilih **Ride** atau **Explore** di kartu rute. Keduanya bisa memakai rute Normal atau Gravel.
 
 ### Mode Normal
 
@@ -41,13 +44,13 @@ Jalan tol, larangan sepeda, dan pagar ditolak di kedua pilihan. Selama sesi HP b
   </tr>
   <tr>
     <td width="25%" valign="top"><img src="gambar/rekaman.webp" alt="Sesi berjalan"><br><b>Sesi berjalan</b><br>Kursor dan jejaknya mengikuti kecepatan</td>
-    <td width="25%" valign="top"><img src="gambar/petunjuk-belok.webp" alt="Petunjuk belok"><br><b>Petunjuk belok</b><br>Muncul mulai 50 m sebelum belokan</td>
+    <td width="25%" valign="top"><img src="gambar/petunjuk-belok.webp" alt="Petunjuk belok"><br><b>Petunjuk belok</b><br>Muncul 8 detik sebelum belokan</td>
     <td width="25%" valign="top"><img src="gambar/kembali-ke-rute.webp" alt="Di luar rute"><br><b>Di luar rute</b><br>Capsule kuning menunjukkan rute terdekat</td>
     <td width="25%" valign="top"><img src="gambar/perjalanan-tersimpan.webp" alt="Perjalanan tersimpan"><br><b>Perjalanan tersimpan</b><br>Langsung lihat setelah sesi selesai</td>
   </tr>
 </table>
 
-### Mode Eksplorasi
+### Explore
 
 Untuk saat kamu bingung mau ke mana. Pilih jaraknya, lempar dadunya, dan dapatkan putaran acak yang mulai dan selesai di tempatmu. Tujuannya mencari jalan yang berbeda dan wilayah yang belum pernah kamu lewati.
 
@@ -67,17 +70,39 @@ Untuk saat kamu bingung mau ke mana. Pilih jaraknya, lempar dadunya, dan dapatka
     <td width="25%" valign="top"><img src="gambar/eksplorasi-sesi.webp" alt="Menuju checkpoint"><br><b>Menuju checkpoint</b><br>Jarak ke cincin berikutnya, dan tombol Pulang</td>
     <td width="25%" valign="top"><img src="gambar/eksplorasi-tercapai.webp" alt="Checkpoint tercapai"><br><b>Checkpoint tercapai</b><br>Karakter memainkan cincinnya</td>
     <td width="25%" valign="top"><img src="gambar/eksplorasi-wilayah.webp" alt="Eksplorasi wilayah"><br><b>Eksplorasi wilayah</b><br>Kotak 1 × 1 km yang pernah dilewati terbuka terang</td>
-    <td width="25%" valign="top"><img src="gambar/eksplorasi-selesai.webp" alt="Ringkasan eksplorasi"><br><b>Ringkasan eksplorasi</b><br>Checkpoint, achievement, dan wilayah baru</td>
+    <td width="25%" valign="top"><img src="gambar/eksplorasi-selesai.webp" alt="Ringkasan eksplorasi"><br><b>Ringkasan eksplorasi</b><br>Checkpoint, rekor, dan wilayah baru</td>
+  </tr>
+</table>
+
+## Mini game
+
+Membuat rute sambil bermain. Karaktermu berjalan sendiri di jalan sungguhan, usapan membelokkannya, dan jejaknya bisa menjadi rute sepeda. Ketuk kursor, lalu tombol joystick di kanan namanya. Hanya bisa dibuka tanpa sesi dan di luar mode hemat.
+
+- **Chill** tanpa pengejar. **Chase** dengan tiga nyawa dan sampai empat pengejar. **Chaos** sama, tetapi petanya gelap.
+- Tempat mulainya bebas: geser, cubit, atau ketuk peta.
+- **Rapikan** membuang jalan buntu, putaran kecil, larangan sepeda, dan ruas yang melawan arah. Bagian lain bisa ikut dibuang atau disimpan satu per satu, dan tambahan jaraknya terlihat.
+- Rutenya masuk ke Rute GPX bersama peta offline. Rute yang masih melewati jalan terlarang tidak bisa dipakai untuk navigasi.
+
+<table>
+  <tr>
+    <td width="25%" valign="top"><img src="gambar/mini-level.webp" alt="Pilih level"><br><b>Pilih level</b><br>Dan pilih tempat mulainya di peta</td>
+    <td width="25%" valign="top"><img src="gambar/mini-chase.webp" alt="Chase"><br><b>Chase</b><br>Jangan sampai tertangkap tiga kali</td>
+    <td width="25%" valign="top"><img src="gambar/mini-chaos.webp" alt="Chaos"><br><b>Chaos</b><br>Hanya sekitar karaktermu yang terang</td>
+    <td width="25%" valign="top"><img src="gambar/mini-hasil.webp" alt="Hasil"><br><b>Hasil</b><br>Jarak, waktu, dan rekor barunya</td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top"><img src="gambar/mini-rapikan.webp" alt="Rapikan"><br><b>Rapikan</b><br>Yang dibuang bergaris merah putus-putus</td>
+    <td width="25%" valign="top"><img src="gambar/mini-tersimpan.webp" alt="Rute tersimpan"><br><b>Rute tersimpan</b><br>Petanya langsung diunduh</td>
   </tr>
 </table>
 
 ## Riwayat
 
-Setiap perjalanan tersimpan di HP dengan jejak, statistik, dan jenis rutenya. Catatannya bisa diedit, dan datanya bisa diekspor ke GPX untuk Strava atau dicadangkan ke satu berkas.
+Setiap perjalanan tersimpan di HP dengan jejak, statistik, dan penanda jenis rutenya: Free roam, Normal, Gravel, atau Explore. Catatannya bisa diedit, dan datanya bisa diekspor ke GPX untuk Strava atau dicadangkan ke satu berkas.
 
 <table>
   <tr>
-    <td width="25%" valign="top"><img src="gambar/riwayat.webp" alt="Riwayat"><br><b>Riwayat</b><br>Ringkasan bulan, jenis rute, dan achievement</td>
+    <td width="25%" valign="top"><img src="gambar/riwayat.webp" alt="Riwayat"><br><b>Riwayat</b><br>Ringkasan bulan, jenis rute, dan rekor</td>
     <td width="25%" valign="top"><img src="gambar/detail-perjalanan.webp" alt="Detail"><br><b>Detail</b><br>Ikon di titik puncak tiap statistik</td>
     <td width="25%" valign="top"><img src="gambar/grafik.webp" alt="Grafik"><br><b>Grafik</b><br>Sentuh untuk melihat nilai dan waktunya</td>
     <td width="25%" valign="top"><img src="gambar/medan.webp" alt="Medan"><br><b>Medan</b><br>Waktu, jarak, dan kecepatan per kemiringan</td>
@@ -90,9 +115,13 @@ Setiap perjalanan tersimpan di HP dengan jejak, statistik, dan jenis rutenya. Ca
   </tr>
 </table>
 
-## Achievement
+## Rekor
 
-Total sejak hari pertama, rekor satu sesi, waktu tercepat 5K sampai 100K, power terkuat, dan kebiasaan bersepeda. Tiap total punya gambar dari datanya sendiri.
+Enam total sejak hari pertama, masing-masing dengan gambar dari datanya sendiri. Di bawahnya ada tiga tab:
+
+- **Ride:** rekor satu sesi, waktu tercepat 5K sampai 100K, power terkuat, dan kebiasaan bersepeda.
+- **Explore:** cincin terkumpul, putaran lengkap, dan wilayah yang terbuka.
+- **Arcade:** hasil mini game, terpisah dari perjalanan.
 
 <table>
   <tr>
@@ -101,11 +130,15 @@ Total sejak hari pertama, rekor satu sesi, waktu tercepat 5K sampai 100K, power 
     <td width="25%" valign="top"><img src="gambar/achievement-rekor.webp" alt="Rekor satu sesi"><br><b>Rekor satu sesi</b><br>Nilai terbaik dan tanggalnya</td>
     <td width="25%" valign="top"><img src="gambar/achievement-waktu.webp" alt="Waktu tercepat"><br><b>Waktu tercepat</b><br>Dari potongan terbaik di semua perjalanan</td>
   </tr>
+  <tr>
+    <td width="25%" valign="top"><img src="gambar/rekor-explore.webp" alt="Explore"><br><b>Explore</b><br>Catatan dari sesi Explore</td>
+    <td width="25%" valign="top"><img src="gambar/rekor-arcade.webp" alt="Arcade"><br><b>Arcade</b><br>Catatan dari mini game</td>
+  </tr>
 </table>
 
 ## Rute GPX dan peta offline
 
-Impor rute GPX atau simpan rute buatan sendiri, sekaligus petanya untuk dipakai tanpa internet.
+Impor rute GPX atau simpan rute buatan sendiri, sekaligus petanya untuk dipakai tanpa internet. Lewat **Bagikan GPX** di menu opsinya, rute bisa dikirim ke perangkat atau aplikasi lain.
 
 <table>
   <tr>
@@ -151,7 +184,7 @@ Untuk sesi panjang atau baterai yang menipis.
     <td width="25%" valign="top"><img src="gambar/peta.webp" alt="Peta GPS"><br><b>Peta GPS</b><br>Tampilan gelap</td>
     <td width="25%" valign="top"><img src="gambar/peta-terang.webp" alt="Peta GPS, terang"><br><b>Peta GPS, terang</b><br>Pilih sendiri atau otomatis menurut jam</td>
     <td width="25%" valign="top"><img src="gambar/sapaan.webp" alt="Karakter"><br><b>Karakter</b><br>Menyapa lewat balon layar retro</td>
-    <td width="25%" valign="top"><img src="gambar/kursor.webp" alt="Pilih kursor"><br><b>Pilih kursor</b><br>Ketuk kursor, lalu putar roda</td>
+    <td width="25%" valign="top"><img src="gambar/kursor.webp" alt="Pilih kursor"><br><b>Pilih kursor</b><br>Ketuk kursor, lalu putar roda. Joystick membuka mini game</td>
   </tr>
   <tr>
     <td width="25%" valign="top"><img src="gambar/menu.webp" alt="Menu"><br><b>Menu</b><br>Karakter, perjalanan, rute, dan pengaturan</td>
@@ -178,7 +211,7 @@ Video perjalanan atau empat belas layout data, transparan maupun di atas foto da
     <td width="25%" valign="top"><img src="gambar/bagikan-kilometer.webp" alt="Kilometer"><br><b>Kilometer</b><br>Kecepatan tiap kilometer</td>
   </tr>
   <tr>
-    <td width="25%" valign="top"><img src="gambar/bagikan-tegak.webp" alt="Tegak"><br><b>Tegak</b><br>Profil elevasi, titik puncak, dan achievement</td>
+    <td width="25%" valign="top"><img src="gambar/bagikan-tegak.webp" alt="Tegak"><br><b>Tegak</b><br>Profil elevasi, titik puncak, dan rekor</td>
     <td width="25%" valign="top"><img src="gambar/bagikan-medan.webp" alt="Medan"><br><b>Medan</b><br>Waktu menurut kecepatan dan kemiringan</td>
     <td width="25%" valign="top"><img src="gambar/bagikan-skema.webp" alt="Skema"><br><b>Skema</b><br>Pita rute, menebal di tanjakan</td>
     <td width="25%" valign="top"><img src="gambar/bagikan-aura.webp" alt="Aura"><br><b>Aura</b><br>Elevasi, kecepatan, dan detak jantung</td>
@@ -190,4 +223,4 @@ Video perjalanan atau empat belas layout data, transparan maupun di atas foto da
   </tr>
 </table>
 
-Semua gambar dan video diambil dari emulator Android pada 31 Desember 2026. Rute, posisi, nama, detak jantung, dan riwayat di dalamnya adalah data simulasi di rute publik. Sebagian video dipercepat, dan bagian kedua video pembukaan diperlambat.
+Semua gambar dan video diambil dari emulator Android pada 31 Desember 2026 dan 2 Januari 2027. Rute, posisi, nama, detak jantung, dan riwayat di dalamnya adalah data simulasi di rute publik. Sebagian video dipercepat, dan bagian kedua video pembukaan diperlambat.
